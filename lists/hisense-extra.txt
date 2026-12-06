@@ -1,0 +1,9 @@
+! Title: Hisense Blocklist – Extra
+! Description: Hisense ads, ACR tracking and telemetry. Personal use.
+! Version: 2026.12.06
+! Rules: 4
+
+||acr.unruly.co^
+||rsc-ads.vidaahub.com^
+||rsc-mntz.vidaahub.com^
+||abtest-tv.vidaahub.com^
