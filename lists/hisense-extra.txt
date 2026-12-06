@@ -17,3 +17,8 @@
 ||nrdp.push.prod.netflix.com^
 ||doubleclick.net^
 ||pixel.ssai.media^
+
+||exc-jrnl-*.vidaahub.com^
+||policy-jrnl-*.vidaahub.com^
+||tracking-vss.vidaahub.com^
+||recommend-ui-*.vidaahub.com^
