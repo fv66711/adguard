@@ -7,3 +7,13 @@
 ||rsc-ads.vidaahub.com^
 ||rsc-mntz.vidaahub.com^
 ||abtest-tv.vidaahub.com^
+
+||ter-jrnl-eu.vidaahub.com^
+||ter-jrnl-na.vidaahub.com^
+||telemetry.vidaahub.com^
+||metrics.vidaahub.com^
+||rpt-mntz-azure.vidaahub.com^
+||logs.netflix.com^
+||nrdp.push.prod.netflix.com^
+||doubleclick.net^
+||pixel.ssai.media^
