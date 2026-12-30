@@ -1,7 +1,7 @@
 ! Title: Hisense Blocklist – Extra
-! Description: Hisense ads, ACR tracking and telemetry. Personal use.
-! Version: 2026.12.06
-! Rules: 4
+! Description: Hisense ads, ACR tracking, telemetry and OTA firmware updates. Personal use.
+! Version: 2026.12.30
+! Rules: 22
 
 ||acr.unruly.co^
 ||rsc-ads.vidaahub.com^
@@ -22,3 +22,13 @@
 ||policy-jrnl-*.vidaahub.com^
 ||tracking-vss.vidaahub.com^
 ||recommend-ui-*.vidaahub.com^
+
+
+! Hisense / VIDAA - OTA firmware updates
+! Current firmware update infrastructure
+||ota-tv.vidaahub.com^
+||ota-dl.vidaahub.com^
+
+! Legacy firmware update infrastructure
+||ota-tv.intsmarthub.com^
+||ota-dl.intsmarthub.com^
